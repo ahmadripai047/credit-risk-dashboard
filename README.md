@@ -1,4 +1,5 @@
 # Credit Risk Analysis Dashboard
+👉 [Klik di sini untuk melihat Dashboard] (https://credit-risk-dashboard-proyek.streamlit.app/)
 
 ## Deskripsi Proyek
 Proyek analisis data ini bertujuan untuk mengeksplorasi dataset **Credit Risk** guna memahami faktor-faktor yang mempengaruhi risiko gagal bayar (default) peminjam. Dashboard interaktif dibangun menggunakan **Streamlit**.
